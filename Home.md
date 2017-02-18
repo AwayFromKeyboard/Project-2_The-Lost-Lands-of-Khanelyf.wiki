@@ -2,11 +2,17 @@
 
 ![](http://pop-verse.com/wp-content/uploads/2013/04/AoE-II-screenshot-2.jpg)
 
-* Daniel Garcia [@viriato22](https://github.com/viriato22) (Team Lead)
+* [Daniel Garcia](https://github.com/viriato22)  (Team Lead)
 
-* Daniel Garcia (Team Lead)
-  * [@viriato22](https://github.com/viriato22) 
+* [Andreu Sacasas](https://github.com/Andreu997) (Manager)
 
-* [Daniel Garcia](https://github.com/viriato22) (Team Lead)
+* [Enrique Ibáñez](https://github.com/QuiqueUPC) (Art and Sound)
 
+* [Simón Stoyanov](https://github.com/SimonStoyanov) (Code)
+
+* [Sergi Parra](https://github.com/t3m1X) (QA)
+
+* [Eric Abad](https://github.com/cireks) (Design)
+
+* [Oriol Rodriguez](https://github.com/Eweer) (UI)
 
