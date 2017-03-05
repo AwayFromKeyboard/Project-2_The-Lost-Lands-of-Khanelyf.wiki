@@ -10,7 +10,11 @@ Pages
  * Menu button
  * Gold resource display
  * Active character portrait display
- * 
+* Menu
+ * Save game
+ * Load game
+ * Return to main menu
+ * Quit game 
 
 Draft
 ![Draft](http://i.imgur.com/m2SG71y.jpg)
