@@ -80,14 +80,14 @@ PC
 
 ## Version List
 For this Project we are going to produce 10 main releases through the development of the game:
-V0.1- Pathfinding of a unit and camera culling. 27/2
-V0.2- Unit attack, punching bag (entity that receives attacks) and unit creation. 13/3
-V0.3- Troop pathfinding and attack with troops. 19/3
-V0.4- Full map, minimap and UI art implemented. 26/3
-V0.5- Resouce gathering (gold), unit creation with recources and minimap pathfinding. 3/4
-V0.6- Enemies AI and dialog/quest manager. 17/4
-V0.7- Fog of war. 24/4
-V0.8- Scene manager, menu and pause. 1/5
-V0.9- All particles and sounds implemented. 8/5
-V1.0- Gold. 22/5
+* v0.1- Pathfinding of a unit and camera culling. 27/2
+* v0.2- Unit attack, punching bag (entity that receives attacks) and unit creation. 13/3
+* v0.3- Troop pathfinding and attack with troops. 19/3
+* v0.4- Full map, minimap and UI art implemented. 26/3
+* v0.5- Resouce gathering (gold), unit creation with recources and minimap pathfinding. 3/4
+* v0.6- Enemies AI and dialog/quest manager. 17/4
+* v0.7- Fog of war. 24/4
+* v0.8- Scene manager, menu and pause. 1/5
+* v0.9- All particles and sounds implemented. 8/5
+* v1.0- Gold. 22/5
 As seen above, each release will be launched with a difference of time that can vary from one to two weeks until v0.9. After that, we will be launching small releases each 2 two or 3 days (starting from 0.9.1+) while on development freeze in order to polish the game for the v1.0
