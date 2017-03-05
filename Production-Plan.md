@@ -1,4 +1,4 @@
-- General Calendar of work: include every sprint and milestones for each version.
+# General Calendar of work
 
 - Risk and contingency list.
 
