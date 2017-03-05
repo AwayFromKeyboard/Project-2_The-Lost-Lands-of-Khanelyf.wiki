@@ -22,7 +22,8 @@ v0.9- All particles and sounds implemented. 8/5
 
 v1.0- Gold. 22/5
 
-As seen above, each release will be launched with a difference of time that can vary from one to two weeks until v0.9. After that, we will be launching small releases each 2 two or 3 days (starting from 0.9.1+) while on development freeze in order to polish the game for the v1.0.  We have designed a gantt chart in order to keep clear the milestones proposed:
+As seen above, each release will be launched with a difference of time that can vary from one to two weeks until v0.9. After that, we will be launching small releases each 2 two or 3 days (starting from 0.9.1+) while on development freeze in order to polish the game for the v1.0.  
+We have designed a gantt chart in order to keep clear the milestones proposed:
 
 
 - Risk and contingency list.
