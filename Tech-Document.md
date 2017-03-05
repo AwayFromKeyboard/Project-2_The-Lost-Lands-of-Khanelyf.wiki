@@ -5,6 +5,20 @@ Variables will be presented in snake_case style
 ```c++
 list<PathNode> node_list
 ```
+They must be initialized when possible to avoid errors while compiling
+```c++
+char c = 0;
+int i = 0;
+float f = 0.0f
+uint ui = 0;
+bool b = false;
+enum_type e = enum_type::null
+pointer* p = nullptr;
+SDL_Rect r = NULLRECT
+SDL_Color co = NULLCOLOR
+iPoint ip = NULLPOINT
+fPoint fp = NULLPOINT
+```
 ### Enums
 Enums will be written in snake_case style, and so will the cases inside   
 ```c++
