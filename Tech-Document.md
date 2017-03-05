@@ -10,6 +10,7 @@ They must be initialized when possible to avoid errors while compiling
 char c = 0;
 int i = 0;
 float f = 0.0f
+double d = 0;
 uint ui = 0;
 bool b = false;
 enum_type e = enum_type::null
