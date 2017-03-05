@@ -38,8 +38,6 @@ We have designed a gantt chart in order to keep clear the milestones proposed:
 
 ![](http://i.imgur.com/By2F2LX.jpg)
 
-- Risk and contingency list.
+## Risk and contingency list
 
-- Record of the meetings and postmortems of each sprint. Log of average estimation
-
-deviation. This should be delivered later on.
+## Record of the meetings and postmortems of each sprint
