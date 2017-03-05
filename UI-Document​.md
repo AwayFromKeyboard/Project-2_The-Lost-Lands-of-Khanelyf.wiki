@@ -11,3 +11,6 @@ Pages
  * Gold resource display
  * Active character portrait display
  * 
+
+Draft
+![Draft](http://imgur.com/m2SG71y)
