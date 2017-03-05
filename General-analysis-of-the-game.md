@@ -1,4 +1,14 @@
-- Genre, compare to similar games, market positioning.
+## Genre
+
+*** is a RTS/RPG that focuses on combat and strategy.
+
+## Comparation with similar games
+
+x
+
+## Market positioning
+
+x
 
 - Technical profile: hardware baseline (cpu, gpu, memory), original resolution, fps, etc.
 
