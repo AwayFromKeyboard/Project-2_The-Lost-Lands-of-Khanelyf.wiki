@@ -73,7 +73,7 @@ j1PerfTimer.cpp
 * Before synching the branch, the one responsible of creating it should advise his team members.
 
 ## UML
-https://www.gliffy.com/go/share/slld3d03qqot138cc5di
+https://creately.com/diagram/izphjilv2/ziAc8LPHZBOH1CjrkpUzps6gaZk%3D
 
 ## Target Hardware
 PC
