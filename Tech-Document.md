@@ -20,9 +20,9 @@ iPoint ip = NULLPOINT
 fPoint fp = NULLPOINT
 ```
 ### Enums
-Enums will be written in snake_case style, and so will the cases inside. The last case of the enum must be a null for initializing purposes
+Enums will be written in snake_case style, and so will the cases inside. There wil be a on the enum that must be a null for initializing purposes
 ```c++
-enum ui_element { ui_window, ui_button, ..., null }
+enum ui_element { ui_window, ui_button, ..., null } // the null case can have other names like player_null
 ```
 ### Defines
 Defines will be created in ALL CAPS and snake_case styles   
