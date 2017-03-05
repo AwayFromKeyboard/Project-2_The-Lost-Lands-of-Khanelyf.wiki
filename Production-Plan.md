@@ -3,31 +3,31 @@
 For this Project we are going to produce 10 main releases through the development of the game:
 
 - v0.1- Pathfinding of a unit and camera culling.  
-Deadline 27/2
+Deadline - 27/2
 
 - v0.2- Unit attack, punching bag (entity that receives attacks) and unit creation.  
-Deadline 13/3
+Deadline - 13/3
 
 - v0.3- Troop pathfinding and attack with troops.  
-Deadline 19/3
+Deadline - 19/3
 
 - v0.4- Full map, minimap and UI art implemented.  
-Deadline 26/3
+Deadline - 26/3
 
 - v0.5- Resource gathering (gold), unit creation with resources and minimap pathfinding.  
-Deadline 3/4
+Deadline - 3/4
 
 - v0.6- Enemies AI and dialog/quest manager.  
-Deadline 17/4
+Deadline - 17/4
 
 - v0.7- Fog of war.  
-Deadline 24/4
+Deadline - 24/4
 
 - v0.8- Scene manager, menu and pause.  
-Deadline 1/5
+Deadline - 1/5
 
 - v0.9- All particles and sounds implemented.  
-Deadline 8/5
+Deadline - 8/5
 
 - v1.0- Gold.  
 Deadline - 22/5
