@@ -36,7 +36,7 @@ As seen above, each release will be launched with a difference of time that can 
  
 We have designed a gantt chart in order to keep clear the milestones proposed:
 
-!(http://imgur.com/a/Yie1Z)
+!(http://imgur.com/By2F2LX)
 
 - Risk and contingency list.
 
