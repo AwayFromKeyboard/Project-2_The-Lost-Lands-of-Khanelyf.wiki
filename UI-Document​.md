@@ -11,6 +11,7 @@ Pages
  * Load game
  * Return to main menu
  * Quit game 
+ * Resume game
 
 Draft
-![Draft](http://i.imgur.com/m2SG71y.jpg)
+![In_Game](http://i.imgur.com/m2SG71y.jpg)
