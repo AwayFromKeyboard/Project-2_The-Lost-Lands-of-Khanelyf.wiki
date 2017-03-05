@@ -90,4 +90,5 @@ For this Project we are going to produce 10 main releases through the developmen
 * v0.8- Scene manager, menu and pause. 1/5
 * v0.9- All particles and sounds implemented. 8/5
 * v1.0- Gold. 22/5
-As seen above, each release will be launched with a difference of time that can vary from one to two weeks until v0.9. After that, we will be launching small releases each 2 two or 3 days (starting from 0.9.1+) while on development freeze in order to polish the game for the v1.0
+
+Each release will be launched with a difference of time that can vary from one to two weeks until v0.9. After that, we will be launching small releases for 2 or 3 days (starting from 0.9.1+) while on development freeze in order to polish the game for the v1.0
