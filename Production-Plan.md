@@ -1,4 +1,4 @@
-## - General Calendar of work
+## General Calendar of work
 
 For this Project we are going to produce 10 main releases through the development of the game:
 
