@@ -13,13 +13,8 @@
  * [Controls](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B#3-controls)
  * [Game Subsystems](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B#4-game-subsystems)
 * [UI Document](https://github.com/viriato22/Project_2/wiki/UI-Document%E2%80%8B)
-
 * [Audio Bible](https://github.com/viriato22/Project_2/wiki/Audio-Bible)
-
 * [Art Bible](https://github.com/viriato22/Project_2/wiki/Art-Bible)
-
 * [Tech Document](https://github.com/viriato22/Project_2/wiki/Tech-Document)
-
 * [QA Plan](https://github.com/viriato22/Project_2/wiki/QA-Plan%E2%80%8B)
-
 * [Production Plan](https://github.com/viriato22/Project_2/wiki/Production-Plan)
