@@ -183,7 +183,7 @@ For this Project we are going to produce 10 main releases through the developmen
          + When a building loses life points
 - Sounds implemented
 ```
-* From **v0.8.1** to **v0.9** (not including v0.9)
+* From **v0.8.1** to **v0.9**
 ```
 - Polish
 ```
