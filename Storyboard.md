@@ -22,9 +22,11 @@ Your fate is now on your very hands.
 ##Chapter 1
 
 **NPC-1:**
+
 Here young traveler. I come from north seeking for help. There are a few warriors plundering my town. Would you help me?
 
 **Hero:**
+
  Yes, I will save your town old man.
 
 *Quest 1*
@@ -65,6 +67,7 @@ Our only mission is to give our life to this people, my Sargent!
 ##Chapter 4
 
 **Captain:**
+
 My lord the forces are ready to launch an attack. We trust in your ability to lead us and defeat the enemy!
 
 *Final quest*
