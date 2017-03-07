@@ -56,18 +56,21 @@ Enemies are key to the gameplay. They will be a civilization controlled by IA th
 
 Quests are a guide through the gameplay and the story of the game to advance, it is required to do them so the experience is complete, the player gets rewards that will drive him to the goal of finally defeating the enemy.
 Preview:
-Quest 1: Enemies defeated in the first town(4 enemies).
-Quest 2: Small nearby camp defeated/captured.
-Quest 3: Do some upgrades/hiring of mercenaries.
-Quest 4: Defeat Enemy camp with wall and defense.
-Quest 5: Go for the enemy!
+
+* Quest 1: Enemies defeated in the first town(4 enemies).
+* Quest 2: Small nearby camp defeated/captured.
+* Quest 3: Do some upgrades/hiring of mercenaries.
+* Quest 4: Defeat Enemy camp with wall and defense.
+* Quest 5: Go for the enemy!
 
 ###5.2 Rewards
 
 Rewards are received after completing a quest or capturing a city: these are in form of gold to spend and in form of titles for the hero. After him receives a title he obtains more attack and life making him stronger and also unlocks more things to do.
 They are an intrinsic motivator to keep interesting in promoting your hero inside the game.
 Titles are received after completing quests that:
+
 Beggar -> Leader -> Sargent -> Lieutenant -> Lord.
+
 This titles have clear scalation at the beggining forcing early power followed by militar ranged titles based on breton army as our graphics are from breton civilization and at the end the realization of our goal. 
 
 ###5.3 Story
