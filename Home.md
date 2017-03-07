@@ -1,4 +1,4 @@
-# Age of Empires II: The Lost Lands of Khanelyf
+# Age of Empires: The Lost Lands of Khanelyf
 
 ![](http://pop-verse.com/wp-content/uploads/2013/04/AoE-II-screenshot-2.jpg)
 
