@@ -1,17 +1,5 @@
-Pages
-* Home screen:
- * Button to start a new game.
- * Button to load a saved game.
-* In game:
- * Menu button
- * Gold resource display
- * Active character portrait display
-* Menu
- * Save game
- * Load game
- * Return to main menu
- * Quit game 
- * Resume game
+Flowchart:
+![flowchart](http://i.imgur.com/iCEIBx9.png)
 
 Draft
 
