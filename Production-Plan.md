@@ -66,5 +66,6 @@ And last but not least we have the meeting on sunday, where we will check if eve
 
 All the meetings are recorded with the following format:
 
-Day / Date / Members who assisted  
-Summary of the meeting
+- Day of the week / Date (number/month) / Members who assisted  
+- Summary of the meeting
+
