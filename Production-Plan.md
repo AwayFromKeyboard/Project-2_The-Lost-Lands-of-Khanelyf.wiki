@@ -54,6 +54,12 @@ If even with that is not possible to keep working as planned because of the time
 
 ## Record of the meetings and postmortems of each sprint
 
-We are doing around 4 or 5 meetings per week,
+We have planned to do 6 meetings per week, 5 during each weekday in the university and another one on sunday through discord.
 
 ![](http://i.imgur.com/cnFkP04.png)
+
+As seen above, the release will be launched on monday night (if there is one that week), and in order to keep track on how the team should work in order to have it on time, the tuesdays we will talk about the next sprint.
+
+All the other weekdays will be to talk breifly about how is doing everyone, and, if there is any kind of problem, we will try to resolve it.
+
+And last but not least we have the meeting on sunday, where we will check if everything is ready for the release.
