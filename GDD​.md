@@ -77,6 +77,8 @@ This titles have clear scalation at the beggining forcing early power followed b
 The story of the game situates the player in the middle of the lands of Khanelyf a land of warriors and kings that seek conquest of others and power. The hero starting as a simple beggar has one mission: become the lord of all Khanelyf.
 This drives him from beeing a nobody to going into the adventure of promoting himself in this world. 
 
+[Narrative story](https://github.com/viriato22/Project_2/wiki/Storyboard)
+
 
 ##6. Closing comments
 This document represents a factual accounting of our game currently in progress and concrete planning for future features. This is more than an “idea”, this is something that is in motion being created by on a quest to make something really fun.
