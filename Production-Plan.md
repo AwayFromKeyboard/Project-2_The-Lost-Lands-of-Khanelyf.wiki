@@ -64,8 +64,14 @@ All the other weekdays will be to talk breifly about how is doing everyone, and,
 
 And last but not least we have the meeting on sunday, where we will check if everything is ready for the release.
 
-All the meetings are recorded with the following format:
+All the meetings are recorded with the following structure:
 
 - Day of the week / Date (number/month) / Members who assisted  
 - Summary of the meeting
 
+The postmortems of each sprint will be done along with the release, and each one describes this points:
+
+- Accomplishments  
+- Lessons learned  
+- Problem areas    
+- Future considerations
