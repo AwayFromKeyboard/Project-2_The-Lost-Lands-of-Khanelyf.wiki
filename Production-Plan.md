@@ -78,9 +78,9 @@ The postmortem of each sprint has this points:
 - Problems found  
 - Future considerations
 
-And inside each point, there will be divisions depending on the type of the information:
+And inside each point, there will be divisions depending on the type of information:
 
 - Time scopes  
-- Processes and practices  
+- Processes 
 - Team members  
 - Technology and tools
