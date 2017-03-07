@@ -56,4 +56,4 @@ If even with that is not possible to keep working as planned because of the time
 
 We are doing around 4 or 5 meetings per week,
 
-![](<iframe src="https://docs.google.com/spreadsheets/d/1Mu-FtI_Yok-eRvsWYSA8buBsRZyB14WsWYup6yzAw78/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false"></iframe>)
+![](https://docs.google.com/spreadsheets/d/1Mu-FtI_Yok-eRvsWYSA8buBsRZyB14WsWYup6yzAw78/pubhtml?gid=0&single=true)
