@@ -10,15 +10,15 @@ The team choose to use the Breton civilization as the assets fitted our vision o
 ##2. Game pillars
 
 The player should be delivered the following experiences:
-* **Strategy** based **combat**-players should be able to gather tropes to make an attack and backing up our HERO.
-* **Story**- The player has to follow the narrative in the form of quests in order to successfully advance.
-* **Building Interaction**- Allows you to obtain tropes and upgrades.
-* **Resource management**- Gold is limited and expected to be used wisely.
+
+* **Agency**- The player follows the evolution of the hero having an emotinal connection.
+* **World impact**- Everything is done changes how much you interact with the world.
+* **Resource management**- Gold is limited so you have to decide what to get and what to discard.
 
 
 ##3. Controls
 
-Controls will be mainly driven by  clicking with the mouse in a intuitive user interface. Also some shortcuts for keyboard will be accesible:
+Controls will be mainly driven by clicking with the mouse in a intuitive user interface. Also some shortcuts for keyboard will be accesible:
 
 ![](http://i.imgur.com/yT8a4nW.jpg)
 
@@ -52,23 +52,25 @@ Enemies are key to the gameplay. They will be a civilization controlled by IA th
 
 ##5. Structure
 
-###5.1 Menu
-
-The game starts in the menu were it is selected the game mode which is a journey to defeat an enemy going through faces of quests to get power in order to fulfil the goal described.
-After the game is over the player is returned to the main menu to restart from the beginning. If the game is paused there will be a return to menu option. If the game is saved the player can access it from main menu (only 1 saved adventure at a time).
-
-
-###5.2 Quests
+###5.1 Quests
 
 Quests are a guide through the gameplay and the story of the game to advance, it is required to do them so the experience is complete, the player gets rewards that will drive him to the goal of finally defeating the enemy.
+Preview:
+Quest 1: Enemies defeated in the first town(4 enemies).
+Quest 2: Small nearby camp defeated/captured.
+Quest 3: Do some upgrades/hiring of mercenaries.
+Quest 4: Defeat Enemy camp with wall and defense.
+Quest 5: Go for the enemy!
 
-
-###5.3 Rewards
+###5.2 Rewards
 
 Rewards are received after completing a quest or capturing a city: these are in form of gold to spend and in form of titles for the hero. After him receives a title he obtains more attack and life making him stronger and also unlocks more things to do.
 They are an intrinsic motivator to keep interesting in promoting your hero inside the game.
+Titles are received after completing quests that:
+Beggar -> Leader -> Sargent -> Lieutenant -> Lord.
+This titles have clear scalation at the beggining forcing early power followed by militar ranged titles based on breton army as our graphics are from breton civilization and at the end the realization of our goal. 
 
-###5.4 Story
+###5.3 Story
 
 The story of the game situates the player in the middle of the lands of Khanelyf a land of warriors and kings that seek conquest of others and power. The hero starting as a simple beggar has one mission: become the lord of all Khanelyf.
 This drives him from beeing a nobody to going into the adventure of promoting himself in this world. 
