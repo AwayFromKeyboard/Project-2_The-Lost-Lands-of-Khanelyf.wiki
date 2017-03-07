@@ -2,37 +2,103 @@
 
 For this Project we are going to produce 10 main releases through the development of the game:
 
-- v0.1- Pathfinding of a unit and camera culling.  
-Deadline - 27/2
+* **v0.1** includes:
+```
+- Jump Point Search Pathfinding and implemented into a basic unit
+- Camera culling
+- Textures with layers to sort in blit
+- Scene manager
+```
+Deadline - 2/27
 
-- v0.2- Unit attack, punching bag (entity that receives attacks) and unit creation.  
-Deadline - 13/3
+* **v0.2** includes:
+```
+- Basic combat system for 1 unit
+- Unit creation with limits (number decreasing for each unit created)
+- Basic combat AI (auto-attack to a close unit within range)
+```
+Deadline - 3/13
 
-- v0.3- Troop pathfinding and attack with troops.  
-Deadline - 19/3
+* **v0.3** includes:
+```
+- Group selection
+- Shortcuts to selected groups (save a selected group to a number)
+- Jump Point Search implemented to groups
+- Basic group combat
+```
+Deadline - 3/19
 
-- v0.4- Full map, minimap and UI art implemented.  
-Deadline - 26/3
+* **v0.4** includes:
+```
+- Map implemented (without all the elements)
+- Minimap fully implemented (with pathfinding)
+- User Interface visuals implemented (resources shown and implemented in the UI, not gathered)
+```
+Deadline - 3/26
 
-- v0.5- Resource gathering (gold), unit creation with resources and minimap pathfinding.  
-Deadline - 3/4
+* **v0.5** includes:
+```
+- Resource gathering
+    > Killing enemies will give gold to the player
+    > Hiring allies will increase the number of "human resources"
+    > Hiring will be limited to a number of "human resources"
+```
+Deadline - 4/3
 
-- v0.6- Enemies AI and dialog/quest manager.  
-Deadline - 17/4
+* **v0.6** includes:
+```
+- AI fully implemented
+    > Predefined paths are followed by the enemies
+    > Every x seconds an enemy will be spawned
+    > Different behaviours
+- Quest manager and dialogues
+    > Player can accept quests or decline them
+    > Completing quests will give the player resources and an upgrade to the hero
+```
+Deadline - 4/17
 
-- v0.7- Fog of war.  
-Deadline - 24/4
+* **v0.7** includes:
+```
+- Fog of war
+- Menu
+    > Pause the game when entering the ingame menu
+    > Silence music of the game (not stop it)
+    > Return to main menu
+    > Save and Load game
+- More than one save game (every save game will be saved in one xml)
+```
+Deadline - 4/24
 
-- v0.8- Scene manager, menu and pause.  
-Deadline - 1/5
+* **v0.8** includes:
+```
+- All particles of the game implemented
+    > Projectiles
+    > "Level up" particles
+    > Fire and smoke:
+         + For cinematic purposes 
+         + When a building loses life points
+- Sounds implemented
+```
+Deadline - 5/1
 
-- v0.9- All particles and sounds implemented.  
-Deadline - 8/5
+* From **v0.8.1** to **v0.9**
+```
+- Polish
+```
+Deadline - 5/8
 
-- v1.0- Gold.  
-Deadline - 22/5
+* From **v0.9.1** to **v1.0** (not including v1.0)
+```
+- Development freeze (bug resolving)
+```
+Deadline - 5/28
+* **v1.0**
+```
+- Gold (the last release of the game without bugs)
+```
+Deadline - 5/28
 
-As seen above, each release will be launched with a difference of time that can vary from one to two weeks. After v0.9, we will be launching small releases each 2 two or 3 days (starting from 0.9.1+) while on development freeze in order to polish the game for the v1.0.
+As seen above, each release will be launched with a difference of time that can vary from one to two weeks. After v0.8, we will be launching small releases each 2 two or 3 days (starting from 0.8.1) and from 0.9 we enter on development freeze in order to solve bugs for the v1.0.
  
 We have designed a gantt chart in order to keep clear the milestones proposed:
 
