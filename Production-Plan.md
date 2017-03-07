@@ -56,4 +56,4 @@ If even with that is not possible to keep working as planned because of the time
 
 We are doing around 4 or 5 meetings per week,
 
-![](file:///C:/Users/andreusv2/Desktop/General%20Schedule%20-%20Sheet1.pdf)
+![](http://i.imgur.com/cnFkP04.png)
