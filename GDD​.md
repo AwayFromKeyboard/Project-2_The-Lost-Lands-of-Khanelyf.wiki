@@ -29,48 +29,48 @@ Controls will be mainly driven by  clicking with the mouse in a intuitive user i
 ###4.1 World
 
 Our world in the game is a single map made by tiles simulating grass, water, sand, bricks and more materials. The world is in 2D with isometric view. We can freely move through the map as long as we are inside land and not colliding with buildings, walls or resources so we can force paths inside the game.
-Fog of war will be implemented in the map for the parts that we have left to explore, enemy territory or we don’t have any ally to give you complete vision.
+Fog of war will be implemented in the map for the parts that are have left to explore, enemy territory or where there isn't any ally to give vision.
 The world will have interactive buildings such as town center, barracks, blacksmith, archery… and also some buildings as props as farm or mining camp.
 Also some non-playable character(NPC) can appear in the map in the form of citizens or workers.
 Customization is not a feature.
 
 ###4.2 Hero
 
-As an RPG our game revolves in the Hero character, our avatar. You will start your game with him and he is the most powerful of the tropes and the catalyst of the adventure. If your Hero dies the game is over.
-His main mechanics are movement and attack. His statistics can be upgraded by completing quests and receiving new titles. You can assign tropes to protect and follow him. It is expected that you use him in all the challenges you face during the game to make sure you succeed.
+As an RPG our game revolves in the Hero character, the avatar. The game starts with him and he is the most powerful of the tropes and the catalyst of the adventure. If the Hero dies the game is over.
+His main mechanics are movement and attack. His statistics can be upgraded by completing quests and receiving new titles. The player can assign tropes to protect and follow him. It is expected that the hero is used in all the challenges the player faces during the game to make sure him succeeds.
 
 
 ###4.3 Resources
 
-The map will have some resources like the original AoE but just as obstacles in the map and props for the world. The only useful resource is gold. Gold cannot be gathered working on mines and will instead be an award you get from quests or conquers. Gold can be spent on upgrading tropes in the respective buildings or to hire new mercenaries for your army. It will be a limited resource so you need to decide on what you will be investing at every stage.
+The map will have some resources like the original AoE but just as obstacles in the map and props for the world. The only useful resource is gold. Gold cannot be gathered working on mines and will instead be an award the player gets from quests or conquers. Gold can be spent on upgrading tropes in the respective buildings or to hire new mercenaries for the army. It will be a limited resource so it is needed to decide on what is going to be invested at every stage.
 
 
 ###4.4 Enemies
 
-Enemies are key to the gameplay. They will be a civilization controlled by IA that will attack us accordingly to their level of growth during the length of the game. The more it lasts the more their hero will gain power stats to compete with ours. He will try to kill your hero and your town center to make you lose the game but also defend himself from you destroying their town center and capturing his towns and cities.
+Enemies are key to the gameplay. They will be a civilization controlled by IA that will attack the hero's domains accordingly to their level of growth during the length of the game. The more it lasts the more this antihero will gain power stats to compete with the main Hero. He will try to kill your hero and your town center to make you lose the game but also defend himself from their town center beeing destroyed and capturing his towns and cities.
 
 
 ##5. Structure
 
 ###5.1 Menu
 
-The game starts in the menu were we select our game mode which is a journey to defeat an enemy going through faces of quests to get power in order to fulfil the goal described.
-After the game is over you will return to the main menu to restart from the beginning. If the game is paused there will be a return to menu option. If the game is saved you can access it from there (only 1 saved adventure at a time).
+The game starts in the menu were it is selected the game mode which is a journey to defeat an enemy going through faces of quests to get power in order to fulfil the goal described.
+After the game is over the player is returned to the main menu to restart from the beginning. If the game is paused there will be a return to menu option. If the game is saved the player can access it from main menu (only 1 saved adventure at a time).
 
 
 ###5.2 Quests
 
-Quests are a guide through the gameplay and the story of the game to advance, it is required to do them so the experience is complete, you get rewards that will drive you to your goal of finally defeating the enemy.
+Quests are a guide through the gameplay and the story of the game to advance, it is required to do them so the experience is complete, the player gets rewards that will drive him to the goal of finally defeating the enemy.
 
 
 ###5.3 Rewards
 
-Rewards are received after completing a quest or capturing a city: these are in form of gold to spend and in form of titles for your hero. After your hero receives a title he obtains more attack and life making him stronger and also unlocks more things to do.
-They are an intrinsic motivator to keep interesting in growing inside the game.
+Rewards are received after completing a quest or capturing a city: these are in form of gold to spend and in form of titles for the hero. After him receives a title he obtains more attack and life making him stronger and also unlocks more things to do.
+They are an intrinsic motivator to keep interesting in promoting your hero inside the game.
 
 ###5.4 Story
 
-The story of the game situates you in the middle of the lands of Khanelyf a land of warriors and kings that seek conquest of others and power. Our hero starting as a simple beggar has one mission: become the lord of all Khanelyf.
+The story of the game situates the player in the middle of the lands of Khanelyf a land of warriors and kings that seek conquest of others and power. The hero starting as a simple beggar has one mission: become the lord of all Khanelyf.
 This drives him from beeing a nobody to going into the adventure of promoting himself in this world. 
 
 
