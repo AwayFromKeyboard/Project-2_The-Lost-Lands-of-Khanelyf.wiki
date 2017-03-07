@@ -17,6 +17,9 @@
 * [Art Bible](https://github.com/viriato22/Project_2/wiki/Art-Bible)
 * [Tech Document](https://github.com/viriato22/Project_2/wiki/Tech-Document)
  * [Code Style](https://github.com/viriato22/Project_2/wiki/Tech-Document#code-style)
+  * [Variables](https://github.com/viriato22/Project_2/wiki/Tech-Document#variables)
+  * [Enums](https://github.com/viriato22/Project_2/wiki/Tech-Document#enums)
+
  * [Branching Policy](https://github.com/viriato22/Project_2/wiki/Tech-Document#branching-policy)
  * [UML](https://github.com/viriato22/Project_2/wiki/Tech-Document#uml)
  * [Target Hardware](https://github.com/viriato22/Project_2/wiki/Tech-Document#target-hardware)
