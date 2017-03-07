@@ -10,10 +10,10 @@ The team choose to use the Breton civilization as the assets fitted our vision o
 ##2. Game pillars
 
 The player should be delivered the following experiences:
-* Strategy based combat-players should be able to gather tropes to make an attack and backing up our HERO.
-* Story- The player has to follow the narrative in the form of quests in order to successfully advance.
-* Building Interaction- Allows you to obtain tropes and upgrades.
-* Resource management- Gold is limited and expected to be used wisely.
+* **Strategy** based **combat**-players should be able to gather tropes to make an attack and backing up our HERO.
+* **Story**- The player has to follow the narrative in the form of quests in order to successfully advance.
+* **Building Interaction**- Allows you to obtain tropes and upgrades.
+* **Resource management**- Gold is limited and expected to be used wisely.
 
 
 ##3. Controls
@@ -71,6 +71,7 @@ They are an intrinsic motivator to keep interesting in growing inside the game.
 ###5.4 Story
 
 The story of the game situates you in the middle of the lands of Khanelyf a land of warriors and kings that seek conquest of others and power. Our hero starting as a simple beggar has one mission: become the lord of all Khanelyf.
+This drives him from beeing a nobody to going into the adventure of promoting himself in this world. 
 
 
 ##6. Closing comments
