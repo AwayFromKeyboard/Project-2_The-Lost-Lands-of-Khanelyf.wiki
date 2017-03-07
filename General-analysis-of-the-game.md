@@ -1,6 +1,6 @@
 ## Genre
 
-This game is an RTRPG that focuses on the story and the management of troops.
+Age of Empires: The Lost Lands of Khanelyf is an RTRPG that focuses on the story and the management of troops.
 
 ## Comparation with similar games
 
