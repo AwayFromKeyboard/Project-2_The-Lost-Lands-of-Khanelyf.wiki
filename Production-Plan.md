@@ -40,4 +40,18 @@ We have designed a gantt chart in order to keep clear the milestones proposed:
 
 ## Risk and contingency list
 
+In order to keep the prduction of the game stable in case something goes wrong, and keeping in mind that every aspect of the game planned on the calendar is very important for the mechanics of the game we decided that, each time something cannot be done in time, all the team will stop following the calendar and will make a sprint to finish it.
+
+If even with that is not possible to keep working as planned because of the time left we will be reducing this aspects:
+
+- Map scale: with less map we can control better how the player will play the game and all the content can be reduced so it is one of the first thing we will do if necessary to keep the project alive.
+
+- IA complexity: this will need a lot of work to be done as well as we want to, but with a lack of time to work on it, the only thing we will be searching for is one IA that works well enough to play the game.
+
+- Quests available: the quests are a huge part of the game, but if we do not have time enough the missions will turn repetitive, so we prefer to cut the number of quests to keep them fresh and different between themselves.
+
+- Dubbed audio: this is a part of the project that we wanted to do ourselves, but if we do not have time, we will need to get all the original audio.
+
 ## Record of the meetings and postmortems of each sprint
+
+We are doing around 4 or 5 meetings per week, most of them 
