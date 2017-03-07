@@ -27,7 +27,7 @@ Here young traveler. I come from north seeking for help. There are a few warrior
 **Hero:**
  Yes, I will save your town old man.
 
-*quest 1*
+*Quest 1*
 
 **Villager:**
 
