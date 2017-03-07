@@ -1,4 +1,4 @@
-* [+Home](https://github.com/viriato22/Project_2/wiki)
+* [Home](https://github.com/viriato22/Project_2/wiki)
  * [Description](https://github.com/viriato22/Project_2/wiki#age-of-empires-the-lost-lands-of-khanelyf)
  * [Team](https://github.com/viriato22/Project_2/wiki#awayfromkeyboard-team)
 * [General Analysis](https://github.com/viriato22/Project_2/wiki/General-analysis-of-the-game)
