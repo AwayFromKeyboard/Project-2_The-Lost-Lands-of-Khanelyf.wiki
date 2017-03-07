@@ -20,34 +20,8 @@ The player should be delivered the following experiences:
 
 Controls will be mainly driven by  clicking with the mouse in a intuitive user interface. Also some shortcuts for keyboard will be accesible:
 
-**Shortcut	**Description
-Space Bar	Views the selected unit
-Arrow Keys	Scroll the game view
-ENTER	Enter chat mode or send chat message (Cheat mode as well)
-ESC	Unselect a unit or building, cancel an order
-+ / -	Increase / Decrease game speed
-TAB	Display next unit or building if multiple units or buildings are selected.  Cycle through selected units and buildings.
-SHIFT
-(while selecting units)	Add this unit to the selection already made.  Select multiple units by dragging a selection box around them or shift-clicking individual units in turn.
-SHIFT
-(while selecting a place to build)	Build multiple buildings by shift-click on the map where you want the buildings to be.  Works for all buildings but the Town Center.
-SHIFT
-(while telling a unit where to go)	You can set waypoints (a path) for unit(s) to follow by shift-clicking on the map where you want the waypoint to be.
-SHIFT+TAB	Cycle through units backwards, displays previous unit in a selection (Opposite direction of TAB)
-F1	Help System
-	
-F3	Pause Game
-F5	Debug Mode (Displays debug information in the top bar where the resource counters are normally)
-PAUSE	Pause Game
-F10	Game Menu
-F11	Displays Elapsed Time and Game speed (1.0 = Normal, 1.5 = Fast, 2.0 = Very Fast)
-1 - 9	Select group assigned to the number
-CTRL+[1-9]	Assign selected units to the group number
-ALT+[1-9]	Select group assigned to number and center view on that group
-SHIFT+[1-9]	Select this group number in addition to units or groups already selected
-CTRL+A	Select and view Archery Range (Repeat to cycle through other Archery Ranges in turn)
-CTRL+B	Select and view Barracks (Repeat to cycle through other Barracks in turn)
-H	Select and view Town Center (Repeat to cycle through other Town Centers in turn)
+![](http://i.imgur.com/yT8a4nW.jpg)
+
 
 
 ##4. Game Subsystems
