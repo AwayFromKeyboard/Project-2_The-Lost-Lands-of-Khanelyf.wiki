@@ -120,15 +120,80 @@ Windows 8 or higher
 
 ## Version List
 For this Project we are going to produce 10 main releases through the development of the game:
-* v0.1- Pathfinding of a unit and camera culling. 27/2
-* v0.2- Unit attack, punching bag (entity that receives attacks) and unit creation. 13/3
-* v0.3- Troop pathfinding and attack with troops. 19/3
-* v0.4- Full map, minimap and UI art implemented. 26/3
-* v0.5- Resouce gathering (gold), unit creation with recources and minimap pathfinding. 3/4
-* v0.6- Enemies AI and dialog/quest manager. 17/4
-* v0.7- Fog of war. 24/4
-* v0.8- Scene manager, menu and pause. 1/5
-* v0.9- All particles and sounds implemented. 8/5
-* v1.0- Gold. 22/5
+* **v0.1** includes:
+```
+- Jump Point Search Pathfinding and implemented into a basic unit
+- Camera culling
+- Textures with layers to sort in blit
+- Scene manager
+```
+* **v0.2** includes:
+```
+- Basic combat system for 1 unit
+- Unit creation with limits (number decreasing for each unit created)
+- Basic combat AI (auto-attack to a close unit within range)
+```
+* **v0.3** includes:
+```
+- Group selection
+- Shortcuts to selected groups (save a selected group to a number)
+- Jump Point Search implemented to groups
+- Basic group combat
+```
+* **v0.4** includes:
+```
+- Map implemented (without all the elements)
+- Minimap fully implemented (with pathfinding)
+- User Interface visuals implemented (resources shown and implemented in the UI, not gathered)
+```
+* **v0.5** includes:
+```
+- Resource gathering
+    > Killing enemies will give gold to the player
+    > Hiring allies will increase the number of "human resources"
+    > Hiring will be limited to a number of "human resources"
+```
+* **v0.6** includes:
+```
+- AI fully implemented
+    > Predefined paths are followed by the enemies
+    > Every x seconds an enemy will be spawned
+    > Different behaviours
+- Quest manager and dialogues
+    > Player can accept quests or decline them
+    > Completing quests will give the player resources and an upgrade to the hero
+```
+* **v0.7** includes:
+```
+- Fog of war
+- Menu
+    > Pause the game when entering the ingame menu
+    > Silence music of the game (not stop it)
+    > Return to main menu
+    > Save and Load game
+- More than one save game (every save game will be saved in one xml)
+```
+* **v0.8** includes:
+```
+- All particles of the game implemented
+    > Projectiles
+    > "Level up" particles
+    > Fire and smoke:
+         + For cinematic purposes 
+         + When a building loses life points
+- Sounds implemented
+```
+* From **v0.8.1** to **v0.9** (not including v0.9)
+```
+- Polish
+```
+* From **v0.9.1** to **v1.0** (not including v1.0)
+```
+- Development freeze (bug resolving)
+```
+* **v1.0**
+```
+- Gold (the last release of the game without bugs)
+```
 
 Each release will be launched with a difference of time that can vary from one to two weeks until v0.9. After that, we will be launching small releases for 2 or 3 days (starting from 0.9.1+) while on development freeze in order to polish the game for the v1.0
