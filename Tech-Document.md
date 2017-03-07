@@ -116,7 +116,7 @@ for (int i = 0; ...; ...)
 https://creately.com/diagram/izphjilv2
 
 ## Target Hardware
-PC
+Windows 8 or higher
 
 ## Version List
 For this Project we are going to produce 10 main releases through the development of the game:
