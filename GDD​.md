@@ -2,7 +2,7 @@
 
 ##1. Core concept (gameplay overview)
 
-Lands of Khanelyf is a real-time role playing video game for PC. It follows the story of a Hero in advancing through our world and promoting in his status as he grows his power. The player controls the hero, as well as his mercenaries and tropes and some actions from buildings. As the player complete the quests he gains power in his hero and is more likely he can defeat the enemy civilization. Simple, clean cut graphics from the original AOE and controls combine to give an easy to learn but engaging play experience.
+Age of Empires: The Lost Lands of Khanelyf is a real-time role playing game for PC. It follows the story of a Hero in advancing through our world and promoting in his status as he grows his power. The player controls the hero, as well as his mercenaries and tropes and some actions from buildings. As the player complete the quests he gains power in his hero and is more likely he can defeat the enemy civilization. Simple, clean cut graphics from the original AOE and controls combine to give an easy to learn but engaging play experience.
 The game will be single player for the campaign mode which is most of the game and it will take you to different parts of the map and different challenges. The challenge for the player will be to know when it’s best for him to attack the enemy civilization without the hero or your home town dying. The game is specially design for PC because of the use the mouse brings.
 The team choose to use the Breton civilization as the assets fitted our vision of the story.
 
