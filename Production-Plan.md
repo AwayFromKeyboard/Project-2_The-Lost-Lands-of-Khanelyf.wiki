@@ -50,8 +50,8 @@ If even with that is not possible to keep working as planned because of the time
 
 - Quests available: the quests are a huge part of the game, but if we do not have time enough the missions will turn repetitive, so we prefer to cut the number of quests to keep them fresh and different between themselves.
 
-- Dubbed audio: this is a part of the project that we wanted to do ourselves, but if we do not have time, we will need to get all the original audio.
+- Dubbed audio: this is a part of the project that we wanted to do ourselves, but if we do not have time, we will need to use all the original audio.
 
 ## Record of the meetings and postmortems of each sprint
 
-We are doing around 4 or 5 meetings per week, most of them 
+We are doing around 4 or 5 meetings per week,
