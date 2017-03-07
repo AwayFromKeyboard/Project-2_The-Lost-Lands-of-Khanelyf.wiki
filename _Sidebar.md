@@ -7,7 +7,6 @@
  * [Marketing Positioning](https://github.com/viriato22/Project_2/wiki/General-analysis-of-the-game#market-positioning)
  * [Technical Profile](https://github.com/viriato22/Project_2/wiki/General-analysis-of-the-game#technical-profile)
  * [History of the game](https://github.com/viriato22/Project_2/wiki/General-analysis-of-the-game#history-of-the-game)
-
 * [GDD](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B)
  * [Core Concept](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B#1-core-concept-gameplay-overview)
  * [Game Pillars](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B#2-game-pillars)
