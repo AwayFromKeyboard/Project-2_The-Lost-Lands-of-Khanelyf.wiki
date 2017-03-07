@@ -55,3 +55,5 @@ If even with that is not possible to keep working as planned because of the time
 ## Record of the meetings and postmortems of each sprint
 
 We are doing around 4 or 5 meetings per week,
+
+![](https://docs.google.com/spreadsheets/d/1Mu-FtI_Yok-eRvsWYSA8buBsRZyB14WsWYup6yzAw78/pub?gid=0&single=true&output=pdf)
