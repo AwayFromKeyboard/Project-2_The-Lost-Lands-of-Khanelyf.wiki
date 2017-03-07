@@ -60,8 +60,7 @@ Preview:
 * Quest 1: Enemies defeated in the first town(4 enemies).
 * Quest 2: Small nearby camp defeated/captured.
 * Quest 3: Do some upgrades/hiring of mercenaries.
-* Quest 4: Defeat Enemy camp with wall and defense.
-* Quest 5: Go for the enemy!
+* Quest 4: Go for the enemy!
 
 ###5.2 Rewards
 
@@ -69,7 +68,7 @@ Rewards are received after completing a quest or capturing a city: these are in 
 They are an intrinsic motivator to keep interesting in promoting your hero inside the game.
 Titles are received after completing quests that:
 
-Beggar -> Leader -> Sargent -> Lieutenant -> Lord.
+Beggar -> Leader -> Sargent -> Lord.
 
 This titles have clear scalation at the beggining forcing early power followed by militar ranged titles based on breton army as our graphics are from breton civilization and at the end the realization of our goal. 
 
