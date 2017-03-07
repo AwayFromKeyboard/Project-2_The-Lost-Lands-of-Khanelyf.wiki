@@ -85,7 +85,7 @@ Files will be added in PascalCase style
 ```c++
 PerfTimer.cpp
 ```
-### Naming
+### Naming Policy
 The names for the variables should be understandable at first sight to anyone that reads the code
 ```c++
 int i // Wrong name
