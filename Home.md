@@ -8,11 +8,9 @@ Project Freedom [temp name] is a RPG / RTS game made by AwayFromKeyboard. The ga
 
 ## AwayFromKeyboard Team
 
-![](http://i.imgur.com/jkMRuF2.png)
-
 * [Daniel Garcia](https://github.com/viriato22)  (Team Lead)
 
-* [Andreu Sacasas](https://github.com/Andreu997) (Manager)
+* [Andreu Sacasas](https://github.com/Andreu997) (Manager)  ![](http://i.imgur.com/jkMRuF2.png)
 
 * [Enrique Ibáñez](https://github.com/QuiqueUPC) (Art and Sound)
 
