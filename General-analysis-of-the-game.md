@@ -1,6 +1,7 @@
 ## Genre
 
 Age of Empires: The Lost Lands of Khanelyf is an RTRPG that focuses on the story and the management of troops. This comes from the mix of Real-time strategy and Role Playing Games.
+
 (RTS) is a subgenre of strategy video games where the game does not progress incrementally in turns. In an RTS, the participants position and maneuver units and structures under their control to secure areas of the map and/or destroy their opponents' assets. In a typical RTS, it is possible to create additional units and structures during the course of a game. This is generally limited by a requirement to expend accumulated resources. These resources are in turn garnered by controlling special points on the map and/or possessing certain types of units and structures devoted to this purpose. More specifically, the typical game of the RTS genre features resource gathering, base building, in-game technological development and indirect control of units.
 
 A role-playing game is a game in which players assume the roles of characters in a fictional setting. Players take responsibility for acting out these roles within a narrative, either through literal acting or through a process of structured decision-making or character development. Actions taken within many games succeed or fail according to a formal system of rules and guidelines.
