@@ -12,7 +12,7 @@ Main menu
  * Exit: A button to return to the main menu.
 
 In game
-* Inside the game the UI should consist on 5 parts:
+* Inside the game the UI should consist on 7 parts:
  * Menu button: A window should appear with buttons:
    * Save: Allows us to save our game progress.
     * Load: Like in the main menu section.
