@@ -50,5 +50,6 @@ The user interface is the only aspect of the game that is slightly modified from
 
 - Help menu removed.
 
+## Sprites used
 
-[Sprites](https://drive.google.com/open?id=0B1zkMugcHgPrdENfd0NmX1hVVk0)
+Here are [Sprites](https://drive.google.com/open?id=0B1zkMugcHgPrdENfd0NmX1hVVk0) used in AoE:LLoK.
