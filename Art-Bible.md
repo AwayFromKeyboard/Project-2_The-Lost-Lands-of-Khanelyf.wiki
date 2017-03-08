@@ -10,9 +10,9 @@ The reason we are taking all the possible art from the original game is because 
 
 Each type of combat units has two different sprite sheets, one for the ally version and another one for the enemy, and the hero and the king have their own and unique one.
 
-### Type of sprites
+### Animations
 
-All the unit sprites have all this states, each one facing south, south-west, west, noth-west and north:
+All the units have 5 types of animations, each one facing south, south-west, west, noth-west and north:
 
 - Idle
 
