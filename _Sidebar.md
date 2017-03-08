@@ -14,6 +14,8 @@
  * [Game Subsystems](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B#4-game-subsystems)
  * [Storyboard](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Storyboard#narrative-story)
 * [UI Document](https://github.com/viriato22/Project_2/wiki/UI-Document%E2%80%8B)
+ * [Flowchart](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/UI-Document%E2%80%8B#flowchart)
+ * [Draft](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/UI-Document%E2%80%8B#draft)
 * [Audio Bible](https://github.com/viriato22/Project_2/wiki/Audio-Bible)
 * [Art Bible](https://github.com/viriato22/Project_2/wiki/Art-Bible)
  * [Mood Analysis](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#mood-analysis)
