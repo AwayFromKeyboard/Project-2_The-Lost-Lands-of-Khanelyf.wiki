@@ -21,9 +21,9 @@ Testers _should_ try to reproduce the bug before submitting an issue through Git
 
 Our Workflows
 ----
-These are our team's workflows for our development, all accordingly to GitFlow, firstly our bug fixing workflow:
+These are our team's workflows for our development, all accordingly to GitFlow, it is worth mentioning that when they mention QA Approval this both means that the code is stable and bug-free, firstly our bug fixing workflow:
 ![](http://i.imgur.com/41xvqCf.png)
 
 This is the development workflow during pre-Alpha:
-![](http://i.imgur.com/Bc81rTT.png)
+![](http://i.imgur.com/dp6Naoe.png)
 
