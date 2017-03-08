@@ -118,6 +118,8 @@ If even with that is not possible to keep working as planned because of the time
 
 - Dubbed audio: this is a part of the project that we wanted to do ourselves, but if we do not have time, we will need to use all the original audio.
 
+![](http://i.imgur.com/HTP56qM.png)
+
 ## Record of the meetings and postmortems of each sprint
 
 We have planned to do 6 meetings per week, 5 during each weekday in the university and another one on sunday through discord.
