@@ -33,42 +33,56 @@ Also as of today Ensemble Studios's Age of Empires is the critically acclaimed, 
 
 ### AGE OF EMPIRES 2
 
-CPU:
-Multimedia PC with Pentium 166MHz or higher processor
-RAM:
-32 MB of Ram for Windows 95, 98, ME, 64 MB for Windows NT 4.0 and Windows 2000
-GPU:
-Super VGA with 2 MB of video memory
-OS:
-Microsoft® Windows® 95/98/Me/XP/NT 4.0 with service pack 5http://gamesystemrequirements.com/
-Store:
-80 MB of available hard disk space (in addition to the original Age of Empires II required disk); additional 100 MB of hard disk space for swap file
-Sound:
-Sound card, speakers or headphones required for audio
-Resolution:
-Super VGA monitor supporting 800x600 resolution
-ODD:
-4x speed or faster CD-ROM drive
-Network:
-56.6 Kbps or better modem for online play
-Recommended peripheral: Microsoft Mouse or compatible pointing device
+CPU: Multimedia PC with Pentium 166MHz or higher processor.
+
+
+RAM: 32 MB of Ram for Windows 95, 98, ME, 64 MB for Windows NT 4.0 and Windows 2000.
+
+
+GPU: Super VGA with 2 MB of video memory.
+
+
+OS: Microsoft® Windows® 95/98/Me/XP/NT 4.0
+
+
+HDD: 80 MB of available hard disk space (in addition to the original Age of Empires II required disk); additional 100 MB of hard disk space for swap file.
+
+
+Sound: Sound card, speakers or headphones required for audio.
+
+
+Resolution: Super VGA monitor supporting 800x600 resolution.
+
+
+ODD: 4x speed or faster CD-ROM drive.
+
+
+Network: 56.6 Kbps or better modem for online play.
+
+
+Recommended peripheral: Microsoft Mouse or compatible pointing device.
 
 
 ### AGE OF EMPIRES 2 HD
 
 MINIMUM:
-OS:
-Windows Vista, 7, 8 Pro+
-Processor:
-1.2GHZ CPU
-Memory:
-1 GB RAM
-Graphics:
-Direct X 9.0c Capable GPU
-DirectX®:9.0c
-Hard Drive:
-2 GB HD space
-RECOMMENDED: Additional:900x600 minimum display resolution
+
+OS: Windows Vista, 7, 8 Pro+
+
+
+Processor: 1.2GHZ CPU
+
+
+Memory: 1 GB RAM
+
+
+Graphics: Direct X 9.0c 
+
+
+Hard Drive: 2 GB HD space
+
+
+RECOMMENDED: 900x600 minimum display resolution.
 
 
 ###FPS
