@@ -6,6 +6,8 @@ The reason we are taking all the possible art from the original game is because 
 
 ## References
 
+![Age of Empires](http://i.imgur.com/w9LhU3G.jpg)
+
 ## Combat units
 
 Each type of combat units has two different sprite sheets, one for the ally version and another one for the enemy, and the hero and the king have their own and unique one.
