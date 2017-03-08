@@ -24,3 +24,6 @@ Our Workflows
 These are our team's workflows for our development, all accordingly to GitFlow, firstly our bug fixing workflow:
 ![](http://i.imgur.com/41xvqCf.png)
 
+This is the development workflow during pre-Alpha:
+![](http://i.imgur.com/Bc81rTT.png)
+
