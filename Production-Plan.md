@@ -100,7 +100,7 @@ Deadline - 5/28
 
 As seen above, each release will be launched with a difference of time that can vary from one to two weeks. After v0.8, we will be launching small releases each 2 two or 3 days (starting from 0.8.1) and from 0.9 we enter on development freeze in order to solve bugs for the v1.0.
  
-We have designed a gantt chart in order to keep clear the milestones proposed:
+We have designed a very resumed gantt chart in order to keep clear the milestones proposed for the releases:
 
 ![](http://i.imgur.com/By2F2LX.jpg)
 
