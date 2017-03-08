@@ -13,3 +13,5 @@ The credits will have the same music as the original game: [link to credits musi
 There may be a tutorial at the start of the game, when the files linked below will be reproduced secuently when completing the parts of the tutorial: [link to the tutorial fx](https://drive.google.com/drive/u/0/folders/0B-xhNqxQmdKYWkhyUEQyRnpwVVE)
 
 The FX of the game are currently placed into the next drive: [link to the general FX drive](https://drive.google.com/drive/u/0/folders/0B-xhNqxQmdKYS2F6dXgwangyZFU)
+
+Also, our game may add some original dubbing, used for story purposes.
