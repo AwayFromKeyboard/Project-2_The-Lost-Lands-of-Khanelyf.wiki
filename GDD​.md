@@ -54,7 +54,7 @@ The player can decide what to increase as he advances. Also the hero has at his 
 
 * Battle shout-that increases the attack and armor of allies in a set range.
 
- It is expected that the hero is used in all the challenges the player faces during the game to make sure him succeeds.
+It is expected that the hero is used in all the challenges the player faces during the game to make sure him succeeds.
 
 
 ###4.3 Resources
