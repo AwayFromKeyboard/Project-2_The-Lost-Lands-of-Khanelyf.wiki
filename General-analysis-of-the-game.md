@@ -88,22 +88,52 @@ As of now 8 games have been released ranging from Pc to Nintendo Ds.
 
 * Age of Empires (1997) [PC]
 
+
 The game uses the Genie, a 2D sprite-based game engine. The game allows the user to act as the leader of an ancient civilization by advancing it through four ages (the Stone, Tool, Bronze, and Iron Ages), gaining access to new and improved units with each advance. Originally touted as Civilization meets Warcraft, some reviewers felt that the game failed to live up to these expectations when it was released. Despite this, it received generally good reviews.
 
+
 * Age of Empires II (1999) [PC]
+
+
 The Age of Kings is set in the Middle Ages and contains thirteen playable civilizations. Players aim to gather resources, which they use to build towns, create armies, and defeat their enemies. There are five historically based campaigns, which constrict the player to specialized and story-backed conditions. There are three additional single-player game modes, and multiplayer is supported. Despite using the same game engine and similar code to its predecessor, development of The Age of Kings took a year longer than expected, forcing Ensemble Studios to release Age of Empires: The Rise of Rome in 1998 instead. The design team focused on resolving significant issues in Age of Empires, but noted on release that some problems remained.
 Reception of The Age of Kings was highly positive. The significant number of new features was praised, as were the gameplay improvements. Some reviewers, however, were critical of the presentation of units—they were seen as bland and uninteresting—while others considered The Age of Kings to be too similar to its predecessor, Age of Empires. Three months after its release, two million copies of The Age of Kings had been shipped, and it topped sales charts in seven countries.
-** * - Age of Empires III (2003) [PC]**
-he game portrays the European colonization of the Americas, between approximately 1492 and 1876 CE. There are fourteen total civilizations to play within the game. Age of Empires III has made several innovations in the series, in particular with the addition of the "Home City", which combines real-time strategy and role-playing game features.
-** * - Age of Mythology (2002) [PC]**
-** * - Age of Mythology: The Titans (2003) [PC]**
-A spin-off from the Age of Empires series, Age of Mythology takes some of its inspiration from the myths and legends of the Greeks, Egyptians, and Norse, rather than from actual historical events.[4] However, many gameplay elements are similar to the Age of Empires series. Its campaign follows an Atlantean admiral, Arkantos, who is forced to travel through the lands of the game's three cultures, hunting for a cyclops who is in league with Poseidon against Atlantis.
+
+
+* Age of Empires III (2003) [PC]
+
+
+The game portrays the European colonization of the Americas, between approximately 1492 and 1876 CE. There are fourteen total civilizations to play within the game. Age of Empires III has made several innovations in the series, in particular with the addition of the "Home City", which combines real-time strategy and role-playing game features.
+
+
+* Age of Mythology (2002) [PC]
+
+
+* Age of Mythology: The Titans (2003) [PC]
+
+
+A spin-off from the Age of Empires series, Age of Mythology takes some of its inspiration from the myths and legends of the Greeks, Egyptians, and Norse, rather than from actual historical events. However, many gameplay elements are similar to the Age of Empires series. Its campaign follows an Atlantean admiral, Arkantos, who is forced to travel through the lands of the game's three cultures, hunting for a cyclops who is in league with Poseidon against Atlantis.
 Age of Mythology was commercially successful, going platinum four months after its release after selling over one million units.
-** *- Age of Empires: The Age of Kings (2006) [Nintendo DS]**
+
+
+* Age of Empires: The Age of Kings (2006) [Nintendo DS]
+
+
 The Age of Kings allows the player to command any one of five historical civilizations: the Britons, Franks, Mongols, Saracens and Japanese. It has a single-player campaign and scenario mode, as well as a multiplayer wireless and hotseat mode.
-** *- Age of Empires: Mythologies (2008) [Nintendo DS]**
+
+
+*Age of Empires: Mythologies (2008) [Nintendo DS]
+
+
 Unlike the original Age of Mythology for the PC, Age of Empires: Mythologies is turn-based as opposed to real-time strategy, where in the vein of Advance Wars and the previous Age of Empires: The Age of Kings, each player is given a turn where their units can make single actions within that turn such as moving to an opposing unit and attacking or capturing or constructing buildings. Every time two rival players' units attack one another, a brief animation of a group of each unit engaging in combat is played on the top screen, along with the resulting damage to their hit points. In standard games, players collect three resources – food, gold and favor – to construct buildings and eventually train units for combat. To gain further units, technologies and buildings, players advance "Ages", starting in the Archaic Age.
-** *- Age of Empires II HD (2013) [PC]**
+
+
+* Age of Empires II HD (2013) [PC]
+
+
 The HD Edition includes both the original game and the expansion The Conquerors, as well as updated graphics for high-resolution displays. It also supports user-generated content through the Steam Workshop and multiplayer games provided through the Steam servers. Three expansions have been released for the HD Edition: The Forgotten in 2013, The African Kingdoms in 2015, and Rise of the Rajas in 2016.
-** *- Age of Empires: Castle Siege (2014) [Android / iOS]**
+
+
+* Age of Empires: Castle Siege (2014) [Android / iOS]
+
+
 Unlike any preceding Age of Empires game, Castle Siege takes the form of a tower defense game.
