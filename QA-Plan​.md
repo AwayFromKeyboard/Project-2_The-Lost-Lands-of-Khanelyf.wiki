@@ -27,3 +27,6 @@ These are our team's workflows for our development, all accordingly to GitFlow, 
 This is the development workflow during pre-Alpha:
 ![](http://i.imgur.com/dp6Naoe.png)
 
+And this is the WorkFlow for Playtesting after Alpha:
+![](http://i.imgur.com/Z19CatT.png)
+
