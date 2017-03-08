@@ -86,7 +86,7 @@ Age of Empire2 uses the same game engine and similar code to its predecessor, al
 
 As of now 8 games have been released ranging from Pc to Nintendo Ds.
 
-** * - Age of Empires (1997) [PC]**
+*** - Age of Empires (1997) [PC]**
 The game uses the Genie, a 2D sprite-based game engine. The game allows the user to act as the leader of an ancient civilization by advancing it through four ages (the Stone, Tool, Bronze, and Iron Ages), gaining access to new and improved units with each advance. Originally touted as Civilization meets Warcraft, some reviewers felt that the game failed to live up to these expectations when it was released.[2] Despite this, it received generally good reviews
 ** * - Age of Empires II (1999) [PC]**
 The Age of Kings is set in the Middle Ages and contains thirteen playable civilizations. Players aim to gather resources, which they use to build towns, create armies, and defeat their enemies. There are five historically based campaigns, which constrict the player to specialized and story-backed conditions. There are three additional single-player game modes, and multiplayer is supported. Despite using the same game engine and similar code to its predecessor, development of The Age of Kings took a year longer than expected, forcing Ensemble Studios to release Age of Empires: The Rise of Rome in 1998 instead. The design team focused on resolving significant issues in Age of Empires, but noted on release that some problems remained.
