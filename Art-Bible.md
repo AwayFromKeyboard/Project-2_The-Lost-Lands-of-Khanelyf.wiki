@@ -34,7 +34,11 @@ As seen in the image, there will be some places marked (with a flag in this case
 
 ## Particles
 
-All the particles will include projectiles, 
+The particles included in the game are:
+
+- Projectiles (arrows, cannonballs, etc.)
+
+- Environment assets (fire and smoke)
 
 ![](http://i.imgur.com/pulPZ0V.png?1)
 
