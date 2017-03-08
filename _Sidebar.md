@@ -12,6 +12,7 @@
  * [Game Pillars](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B#2-game-pillars)
  * [Controls](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B#3-controls)
  * [Game Subsystems](https://github.com/viriato22/Project_2/wiki/GDD%E2%80%8B#4-game-subsystems)
+ * [Storyboard](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Storyboard#narrative-story)
 * [UI Document](https://github.com/viriato22/Project_2/wiki/UI-Document%E2%80%8B)
 * [Audio Bible](https://github.com/viriato22/Project_2/wiki/Audio-Bible)
 * [Art Bible](https://github.com/viriato22/Project_2/wiki/Art-Bible)
