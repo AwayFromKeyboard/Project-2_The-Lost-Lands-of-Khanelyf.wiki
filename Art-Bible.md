@@ -24,6 +24,18 @@ All the units have 5 types of animations, each one facing south, south-west, wes
 
 - Decompose
 
+## Buildings
+
+When the player choses to build something an animation will start, showing the process of construction and ending it with the final building.
+
+![](http://i.imgur.com/XOl5VzF.png?1)
+
+As seen in the image, there will be some places marked (with a flag in this case), where the player can select to build something, after that, the building passes through different states in an animation (one of the sprites symilar to the building in the bottom of the picture) and then the final building will be created. This animation will be done in about 3 seconds.
+
+## Particles
+
+All the particles will include projectiles, 
+
 ![](http://i.imgur.com/pulPZ0V.png?1)
 
 [Sprites](https://drive.google.com/open?id=0B1zkMugcHgPrdENfd0NmX1hVVk0)
