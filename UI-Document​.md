@@ -15,7 +15,7 @@ In game
 * Inside the game the UI should consist on 5 parts:
  * Menu button: A window should appear with buttons:
    * Save: Allows us to save our game progress.
-   * Load: Like in the main menu section.
+    * Load: Like in the main menu section.
    * Main menu: Allows us to return to the main menu.
    * Quit game: Closes the game.
    * Return: Closes the menu.
