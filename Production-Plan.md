@@ -122,7 +122,7 @@ If even with that is not possible to keep working as planned because of the time
 
 We have planned to do 6 meetings per week, 5 during each weekday in the university and another one on sunday through discord.
 
-![](http://i.imgur.com/cnFkP04.png)
+![](http://i.imgur.com/N29wBvU.png)
 
 As seen above, the release will be launched on monday night (if there is one that week), and in order to keep track on how the team should work in order to have it on time, the tuesdays we will talk about the next sprint.
 
