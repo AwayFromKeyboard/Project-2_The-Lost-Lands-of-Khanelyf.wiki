@@ -9,14 +9,12 @@ Knowing that two diferent type of games we are proposing the features of a RPG i
 
 ## Comparation with similar games
 
-* Warcraft 3: a fantasy real-time strategy game released in 2002 by Blizzard Entertainment.
-* Starcraft 2: second instalment in the StarCraft series, one of the most popular modern real-time strategy games. This game is set on space and contains three playable races: the Terrain, the Protoss, and the Zerg.
+* Warcraft 3: It's a fantasy real-time strategy game released in 2002 by Blizzard Entertainment. It has the most similarities of all the games with ours.
 * Stronghold Series: The game focuses on a historical setting (Medieval England). It had a string economic side that felt refreshing (it even has a full campaign based on that).
 * Medieval: Total War is a turn-based strategy and real-time tactics computer game developed by The Creative Assembly and published by Activision. Set in the Middle Ages, it is the second game in the Total War series, following on from the 2000 title Shogun: Total War. Originally announced in August 2001, the game was released in North America on 19 August 2002 and in Europe on 30 August for Microsoft Windows.
-* Anno 1701 (1701 A.D.): This game (which also falls into the real-time strategy category) focuses on the economy of the settlements that the player creates. Notice there are several games in these series.
 * Age of mithology: Age of Mythology (AoM) is a mythology-based real-time strategy video game developed by Ensemble Studios and published by Microsoft Game Studios. It was released on October 30, 2002 in North America and a week later in Europe.
-* Crusader Kings: Crusader Kings II is a grand strategy game set in the Middle Ages, developed by Paradox Development Studio and published by Paradox Interactive as a sequel to Crusader Kings. It was released for Microsoft Windows on February 14, 2012
-The genre is quite wide and has many other games in it: Rise Of Nations, Warhammer 40k, The Lord of the Rings: The Battle for Middle-earth II, etc.
+* Crusader Kings: Crusader Kings II is a grand strategy game set in the Middle Ages, developed by Paradox Development Studio and published by Paradox Interactive as a sequel to Crusader Kings. It was released for Microsoft Windows on February 14, 2012.
+
 
 ## Market positioning
 
