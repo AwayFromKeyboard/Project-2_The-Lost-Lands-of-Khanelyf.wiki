@@ -19,7 +19,7 @@
  * [Mood Analysis](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#mood-analysis)
  * [References](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#references)
  * [Combat Units](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#combat-units)
-  * [Animations](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#animations)
+   * [Animations](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#animations)
  * [Buildings](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#buildings)
  * [Particles](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#particles)
  * [User Interface](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Art-Bible#user-interface)
