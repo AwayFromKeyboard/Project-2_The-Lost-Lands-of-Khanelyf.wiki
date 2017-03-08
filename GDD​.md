@@ -37,7 +37,24 @@ Customization is not a feature.
 ###4.2 Hero
 
 As an RPG our game revolves in the Hero character, the avatar. The game starts with him and he is the most powerful of the tropes and the catalyst of the adventure. If the Hero dies the game is over.
-His main mechanics are movement and attack. His statistics can be upgraded by completing quests and receiving new titles. The player can assign tropes to protect and follow him. It is expected that the hero is used in all the challenges the player faces during the game to make sure him succeeds.
+His main mechanics are movement and attack. His statistics can be upgraded using level points obtained by completing quests and receiving new titles.
+* Life points
+
+* Armor
+
+* Attack
+
+* Armor penetration
+
+* Critical percentatge 
+
+The player can decide what to increase as he advances. Also the hero has at his disposal two abilities:
+
+* Focus target-that comands units around him to attack a selected enemy
+
+* Battle shout-that increases the attack and armor of allies in a set range.
+
+ It is expected that the hero is used in all the challenges the player faces during the game to make sure him succeeds.
 
 
 ###4.3 Resources
