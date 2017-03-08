@@ -36,10 +36,19 @@ As seen in the image, there will be some places marked (with a flag in this case
 
 The particles included in the game are:
 
-- Projectiles (arrows, cannonballs, etc.)
+- Projectiles (arrows, cannonballs, etc.).
 
-- Environment assets (fire and smoke)
+- Environment assets (fire and smoke).
 
-![](http://i.imgur.com/pulPZ0V.png?1)
+## User interface
+
+The user interface is the only aspect of the game that is slightly modified from the original game. Those are the changes:
+
+- Most of the recources removed, only gold and population left.
+
+- Bottom-left space replaced by an image of the hero with his stats.
+
+- Help menu removed.
+
 
 [Sprites](https://drive.google.com/open?id=0B1zkMugcHgPrdENfd0NmX1hVVk0)
