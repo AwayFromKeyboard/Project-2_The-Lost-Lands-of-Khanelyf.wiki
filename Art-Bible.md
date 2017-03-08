@@ -1,6 +1,6 @@
 ## Mood analysis
 
-For Age of empires: The Lost Lands of Khanelyf we are mostly using the original artwork from Age of Empires 2, so leaving aside our own implemetations, we are going to focus on why did the designers from the original game make it like it is.
+For Age of empires: The Lost Lands of Khanelyf we are mostly using the original artwork from Age of Empires 2.
 
 The reason we are taking all the possible art from the original game is because we want it to look like an actual AoE, so the current players of the game can have something to hold on when starting playing to our version. On the other hand, the reason behind the art we are including or removing (this only affects the UI) is not because we do not like the original, but because we do not use it or we need some new art for the new mechanics.
 
