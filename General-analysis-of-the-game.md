@@ -95,7 +95,7 @@ The game uses the Genie, a 2D sprite-based game engine. The game allows the user
 * Age of Empires II (1999) [PC]
 
 
-The Age of Kings is set in the Middle Ages and contains thirteen playable civilizations. Players aim to gather resources, which they use to build towns, create armies, and defeat their enemies. There are five historically based campaigns, which constrict the player to specialized and story-backed conditions. There are three additional single-player game modes, and multiplayer is supported. Despite using the same game engine and similar code to its predecessor, development of The Age of Kings took a year longer than expected, forcing Ensemble Studios to release Age of Empires: The Rise of Rome in 1998 instead. The design team focused on resolving significant issues in Age of Empires, but noted on release that some problems remained.
+Age of Empires II: The Age of Kings is set in the Middle Ages and contains thirteen playable civilizations. Players aim to gather resources, which they use to build towns, create armies, and defeat their enemies. There are five historically based campaigns, which constrict the player to specialized and story-backed conditions. There are three additional single-player game modes, and multiplayer is supported. Despite using the same game engine and similar code to its predecessor, development of The Age of Kings took a year longer than expected, forcing Ensemble Studios to release Age of Empires: The Rise of Rome in 1998 instead. The design team focused on resolving significant issues in Age of Empires, but noted on release that some problems remained.
 Reception of The Age of Kings was highly positive. The significant number of new features was praised, as were the gameplay improvements. Some reviewers, however, were critical of the presentation of units—they were seen as bland and uninteresting—while others considered The Age of Kings to be too similar to its predecessor, Age of Empires. Three months after its release, two million copies of The Age of Kings had been shipped, and it topped sales charts in seven countries.
 
 
@@ -121,7 +121,7 @@ Age of Mythology was commercially successful, going platinum four months after i
 The Age of Kings allows the player to command any one of five historical civilizations: the Britons, Franks, Mongols, Saracens and Japanese. It has a single-player campaign and scenario mode, as well as a multiplayer wireless and hotseat mode.
 
 
-*Age of Empires: Mythologies (2008) [Nintendo DS]
+* Age of Empires: Mythologies (2008) [Nintendo DS]
 
 
 Unlike the original Age of Mythology for the PC, Age of Empires: Mythologies is turn-based as opposed to real-time strategy, where in the vein of Advance Wars and the previous Age of Empires: The Age of Kings, each player is given a turn where their units can make single actions within that turn such as moving to an opposing unit and attacking or capturing or constructing buildings. Every time two rival players' units attack one another, a brief animation of a group of each unit engaging in combat is played on the top screen, along with the resulting damage to their hit points. In standard games, players collect three resources – food, gold and favor – to construct buildings and eventually train units for combat. To gain further units, technologies and buildings, players advance "Ages", starting in the Archaic Age.
