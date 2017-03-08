@@ -40,3 +40,6 @@
  * [Version List](https://github.com/viriato22/Project_2/wiki/Tech-Document#version-list)
 * [QA Plan](https://github.com/viriato22/Project_2/wiki/QA-Plan%E2%80%8B)
 * [Production Plan](https://github.com/viriato22/Project_2/wiki/Production-Plan)
+ * [General Calendar of Work](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Production-Plan#general-calendar-of-work)
+ * [Risk and Contingency List](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Production-Plan#risk-and-contingency-list)
+ * [Record of the Meetings and Postmortems of each Sprint](https://github.com/AwayFromKeyboard/Project-2_The-Lost-Lands-of-Khanelyf/wiki/Production-Plan#record-of-the-meetings-and-postmortems-of-each-sprint)
