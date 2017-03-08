@@ -18,7 +18,7 @@ In game
     * Load: Like in the main menu section.
      * Main menu: Allows us to return to the main menu.
       * Quit game: Closes the game.
-       * Return: Closes the menu.
+      * Return: Closes the menu.
  * Gold display: A display that shows how much gold do we currently have.
  * Character portrait: An image of our character.
  * Skill icons: A group of images with a representation of each skill with its asigned button.
