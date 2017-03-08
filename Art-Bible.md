@@ -10,6 +10,20 @@ The reason we are taking all the possible art from the original game is because 
 
 Each type of combat units has two different sprite sheets, one for the ally version and another one for the enemy, and the hero and the king have their own and unique one.
 
+### Type of sprites
+
+All the unit sprites have all this states, each one facing south, south-west, west, noth-west and north:
+
+- Idle
+
+- Walk
+
+- Attack
+
+- Death
+
+- Decompose
+
 ![](http://i.imgur.com/pulPZ0V.png?1)
 
 [Sprites](https://drive.google.com/open?id=0B1zkMugcHgPrdENfd0NmX1hVVk0)
