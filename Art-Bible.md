@@ -6,7 +6,8 @@ The reason we are taking all the possible art from the original game is because 
 
 ## References
 
-Age of Empires
+**Age of Empires**
+
 ![Age of Empires](http://i.imgur.com/w9LhU3G.jpg)
 
 ## Combat units
