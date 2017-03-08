@@ -1,4 +1,4 @@
-Flowchart:
+##Flowchart
 
 ![flowchart](http://i.imgur.com/iCEIBx9.png)
 
@@ -26,7 +26,7 @@ In game
  * Unit display: A display of the group of soldiers selected.
  * Minimap: A smaller version of the map.
 
-Draft
+## Draft
 
 In game
 ![In_Game](http://i.imgur.com/m2SG71y.jpg)
