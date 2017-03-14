@@ -1,6 +1,7 @@
 # Age of Empires: The Lost Lands of Khanelyf
 
-![](https://lh3.googleusercontent.com/RXtVB5J4S7xYfcZpyloN9axORW2bweDOXAYmcf8bWcECO5tcOqew8ANQEIJXrzr1EayX09XLAq6CHtM=w1366-h638)
+![](http://imgur.com/m6UkeIw)
+
 
 Age of Empires: The Lost Lands of Khanelyf is a RTRPG videogame made by AwayFromKeyboard. The game follows the story of a hero in the lands of Khanelyf, he will have to go through challenges to conquer the land. A rpg that reminds us of Warcraft III but giving more value to the strategy and troop movement of Age of Empires and also keeping their art style. The game supports tutorials and the singleplayer mode. Every acomplishment you make will elevate your status and gain you respect from your people allowing you to make your civilitzation stronger.
 
