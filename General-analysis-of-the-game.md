@@ -86,7 +86,7 @@ Hard Drive: 2 GB HD space
 RECOMMENDED: 900x600 minimum display resolution.
 
 
-###FPS
+### FPS
 
 Multiplayer is capped at 30 FPS.
 Singleplayer you can change it using: press enter and type this: setmaxfps 300
