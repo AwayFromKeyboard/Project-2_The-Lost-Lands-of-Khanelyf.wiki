@@ -1,13 +1,13 @@
-#Game Design Document
+# Game Design Document
 
-##1. Core concept (gameplay overview)
+## 1. Core concept (gameplay overview)
 
 Age of Empires: The Lost Lands of Khanelyf is a real-time role playing game for PC. It follows the story of a Hero in advancing through our world and promoting in his status as he grows his power. The player controls the hero, as well as his mercenaries and tropes and some actions from buildings. As the player complete the quests he gains power in his hero and is more likely he can defeat the enemy civilization. Simple, clean cut graphics from the original AOE and controls combine to give an easy to learn but engaging play experience.
 The game will be single player for the campaign mode which is most of the game and it will take you to different parts of the map and different challenges. The challenge for the player will be to know when it’s best for him to attack the enemy civilization without the hero or your home town dying. The game is specially design for PC because of the use the mouse brings.
 The team choose to use the Breton civilization as the assets fitted our vision of the story.
 
 
-##2. Game pillars
+## 2. Game pillars
 
 The player should be delivered the following experiences:
 
@@ -16,7 +16,7 @@ The player should be delivered the following experiences:
 * **Resource management**- Gold is limited so you have to decide what to get and what to discard.
 
 
-##3. Controls
+## 3. Controls
 
 Controls will be mainly driven by clicking with the mouse in a intuitive user interface. Also some shortcuts for keyboard will be accesible:
 
@@ -24,9 +24,9 @@ Controls will be mainly driven by clicking with the mouse in a intuitive user in
 
 
 
-##4. Game Subsystems
+## 4. Game Subsystems
 
-###4.1 World
+### 4.1 World
 
 Our world in the game is a single map made by tiles simulating grass, water, sand, bricks and more materials. The world is in 2D with isometric view. We can freely move through the map as long as we are inside land and not colliding with buildings, walls or resources so we can force paths inside the game.
 Fog of war will be implemented in the map for the parts that are have left to explore, enemy territory or where there isn't any ally to give vision.
@@ -34,7 +34,7 @@ The world will have interactive buildings such as town center, barracks, blacksm
 Also some non-playable character(NPC) can appear in the map in the form of citizens or workers.
 Customization is not a feature.
 
-###4.2 Hero
+### 4.2 Hero
 
 As an RPG our game revolves in the Hero character, the avatar. The game starts with him and he is the most powerful of the tropes and the catalyst of the adventure. If the Hero dies the game is over.
 His main mechanics are movement and attack. His statistics can be upgraded using level points obtained by completing quests and receiving new titles.
@@ -57,19 +57,19 @@ The player can decide what to increase as he advances. Also the hero has at his 
 It is expected that the hero is used in all the challenges the player faces during the game to make sure him succeeds.
 
 
-###4.3 Resources
+### 4.3 Resources
 
 The map will have some resources like the original AoE but just as obstacles in the map and props for the world. The only useful resource is gold. Gold cannot be gathered working on mines and will instead be an award the player gets from quests or conquers. Gold can be spent on upgrading tropes in the respective buildings or to hire new mercenaries for the army. It will be a limited resource so it is needed to decide on what is going to be invested at every stage.
 
 
-###4.4 Enemies
+### 4.4 Enemies
 
 Enemies are key to the gameplay. They will be a civilization controlled by IA that will attack the hero's domains accordingly to their level of growth during the length of the game. The more it lasts the more this antihero will gain power stats to compete with the main Hero. He will try to kill your hero and your town center to make you lose the game but also defend himself from their town center beeing destroyed and capturing his towns and cities.
 
 
-##5. Structure
+## 5. Structure
 
-###5.1 Quests
+### 5.1 Quests
 
 Quests are a guide through the gameplay and the story of the game to advance, it is required to do them so the experience is complete, the player gets rewards that will drive him to the goal of finally defeating the enemy.
 Preview:
@@ -79,7 +79,7 @@ Preview:
 * Quest 3: Do some upgrades/hiring of mercenaries.
 * Quest 4: Go for the enemy!
 
-###5.2 Rewards
+### 5.2 Rewards
 
 Rewards are received after completing a quest or capturing a city: these are in form of gold to spend and in form of titles for the hero. After him receives a title he obtains more attack and life making him stronger and also unlocks more things to do.
 They are an intrinsic motivator to keep interesting in promoting your hero inside the game.
@@ -89,7 +89,7 @@ Beggar -> Leader -> Sargent -> Lord.
 
 This titles have clear scalation at the beggining forcing early power followed by militar ranged titles based on breton army as our graphics are from breton civilization and at the end the realization of our goal. 
 
-###5.3 Story
+### 5.3 Story
 
 The story of the game situates the player in the middle of the lands of Khanelyf a land of warriors and kings that seek conquest of others and power. The hero starting as a simple beggar has one mission: become the lord of all Khanelyf.
 This drives him from beeing a nobody to going into the adventure of promoting himself in this world. 
@@ -97,6 +97,6 @@ This drives him from beeing a nobody to going into the adventure of promoting hi
 [Narrative story](https://github.com/viriato22/Project_2/wiki/Storyboard)
 
 
-##6. Closing comments
+## 6. Closing comments
 This document represents a factual accounting of our game currently in progress and concrete planning for future features. This is more than an “idea”, this is something that is in motion being created by on a quest to make something really fun.
 
