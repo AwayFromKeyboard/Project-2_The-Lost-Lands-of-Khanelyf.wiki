@@ -1,6 +1,6 @@
-#Narrative Story
+# Narrative Story
 
-##Prologue
+## Prologue
 
 **Narrator:**
 
@@ -19,7 +19,7 @@ Your fate is now on your very hands.
 
 
 
-##Chapter 1
+## Chapter 1
 
 **NPC-1:**
 
@@ -36,7 +36,7 @@ Here young traveler. I come from north seeking for help. There are a few warrior
 You have defeated these undesirables. This town is yours now.
 
 
-##Chapter 2
+## Chapter 2
 
 **Scout:**
 
@@ -51,7 +51,7 @@ the nearby enemy camps before they dare to attack us!
 We salute you as our Sargent.
 
 
-##Chapter 3
+## Chapter 3
 
 **Villager:**
 
@@ -64,7 +64,7 @@ Leader we are growing our town at a very fast pace but we will need more people 
 Our only mission is to give our life to this people, my Sargent!
 
 
-##Chapter 4
+## Chapter 4
 
 **Captain:**
 
