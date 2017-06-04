@@ -34,6 +34,9 @@ The world will have interactive buildings such as town center, barracks, blacksm
 Also some non-playable character(NPC) can appear in the map in the form of citizens or workers.
 Customization is not a feature.
 
+Edit: NPC are there to give quests or aid by telling what to do, rather than doing their own things. You can create or udate buildings on set build places in the map.
+
+
 ### 4.2 Hero
 
 As an RPG our game revolves in the Hero character, the avatar. The game starts with him and he is the most powerful of the tropes and the catalyst of the adventure. If the Hero dies the game is over.
@@ -48,24 +51,28 @@ His main mechanics are movement and attack. His statistics can be upgraded using
 
 * Critical percentatge 
 
-The player can decide what to increase as he advances. Also the hero has at his disposal two abilities:
+Edit: Critical percentatge cannot be upgraded.
 
-* Focus target-that comands units around him to attack a selected enemy
+The player can decide what to increase as he advances. Also the hero has at his disposal three abilities:
 
-* Battle shout-that increases the attack and armor of allies in a set range.
+* Battle shout-that increases the attack of allies in a set range or a 5 second invulnerability depending on the mode you choose.
+
+* Whirlwind-that makes you spin hitting a max of 2 enemies in range.
+
+* Charge-that speeds up to a enemy and hits for a big chunk of damage.
 
 It is expected that the hero is used in all the challenges the player faces during the game to make sure him succeeds.
 
 
 ### 4.3 Resources
 
-The map will have some resources like the original AoE but just as obstacles in the map and props for the world. The only useful resource is gold. Gold cannot be gathered working on mines and will instead be an award the player gets from quests or conquers. Gold can be spent on upgrading tropes in the respective buildings or to hire new mercenaries for the army. It will be a limited resource so it is needed to decide on what is going to be invested at every stage.
+The map will have some resources like the original AoE but just as obstacles in the map and props for the world. The only useful resource is gold. Gold cannot be gathered working on mines and will instead be an award the player gets from quests or conquers. Gold can be spent on upgrading tropes in the respective buildings or to hire new mercenaries for the army and rebuild some of that destroyed buldings. It will be a limited resource so it is needed to decide on what is going to be invested at every stage.
 
 
 ### 4.4 Enemies
 
-Enemies are key to the gameplay. They will be a civilization controlled by IA that will attack the hero's domains accordingly to their level of growth during the length of the game. The more it lasts the more this antihero will gain power stats to compete with the main Hero. He will try to kill your hero and your town center to make you lose the game but also defend himself from their town center beeing destroyed and capturing his towns and cities.
-
+Enemies are key to the gameplay. They will be a civilization controlled by IA that will attack the hero's domains accordingly to their level of growth during the length of the game. There is an antihero that has a lot of power stats to compete with the main Hero. He will try to kill your hero and your town center to make you lose the game but also defend himself from their town center beeing destroyed and capturing his towns and cities.
+Also they will come to you in waves of 3 or 4 every 2 minutes to keep you busy defending.
 
 ## 5. Structure
 
@@ -75,13 +82,17 @@ Quests are a guide through the gameplay and the story of the game to advance, it
 Preview:
 
 * Quest 1: Enemies defeated in the first town(4 enemies).
-* Quest 2: Small nearby camp defeated/captured.
-* Quest 3: Do some upgrades/hiring of mercenaries.
-* Quest 4: Go for the enemy!
+* Quest 2: Building your barrack and first troop.
+* Quest 3: Reclaiming the towers (east).
+* Quest 4: Conquering the citadel full of enemies.
+* Quest 5: Escorting an old man to the town.
+* Quest 6: Bringing the man an object from the enemy
+* Quest 7: Go for the enemy and kill their base!
 
 ### 5.2 Rewards
 
 Rewards are received after completing a quest or capturing a city: these are in form of gold to spend and in form of titles for the hero. After him receives a title he obtains more attack and life making him stronger and also unlocks more things to do.
+Also you can upgrade your stats.
 They are an intrinsic motivator to keep interesting in promoting your hero inside the game.
 Titles are received after completing quests that:
 
