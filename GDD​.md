@@ -55,6 +55,7 @@ Edit: Critical percentatge cannot be upgraded.
 
 The player can decide what to increase as he advances. Also the hero has at his disposal three abilities:
 
+Edit:
 * Battle shout-that increases the attack of allies in a set range or a 5 second invulnerability depending on the mode you choose.
 
 * Whirlwind-that makes you spin hitting a max of 2 enemies in range.
@@ -80,6 +81,7 @@ Also they will come to you in waves of 3 or 4 every 2 minutes to keep you busy d
 
 Quests are a guide through the gameplay and the story of the game to advance, it is required to do them so the experience is complete, the player gets rewards that will drive him to the goal of finally defeating the enemy.
 Preview:
+Edit:
 
 * Quest 1: Enemies defeated in the first town(4 enemies).
 * Quest 2: Building your barrack and first troop.
